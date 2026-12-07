@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEVÉ | Dental Appointment</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">DEVÉ<span>.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#appointment">Appointment</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Welcome Section -->
+       
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="tagline">YOUR SMILE, OUR PRIORITY</p>
+
+        <h1>Your Smile <span>Deserves the Best.</span></h1>
+
+        <p>
+            Experience exceptional dental care in a comfortable
+            and welcoming environment. Let us help you achieve
+            a healthier, more confident smile.
+        </p>
+
+        <a href="#appointment" class="hero-button">
+            Book an Appointment
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="IMAGE/images.jpg"
+             alt="Modern interior of DEVÉ Dental Clinic">
+    </div>
+
+</section>
+
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+
+            <h2>Our Dental Services</h2>
+
+            <p>Choose the dental service you need.</p>
+
+            <div class="service-container">
+
+                <div class="service-card">
+                    <h3>Teeth Cleaning</h3>
+                    <p>Keep your teeth clean and healthy.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Tooth Extraction</h3>
+                    <p>Professional tooth removal services.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Dental Checkup</h3>
+                    <p>Regular examination of your oral health.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Tooth Filling</h3>
+                    <p>Restore teeth affected by cavities.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Appointment Section -->
+        <section class="appointment" id="appointment">
+
+            <h2>Book Your Appointment</h2>
+
+            <p>
+                Fill out the form below to request your dental appointment.
+            </p>
+
+
+<form id="appointmentForm">
+
+    <div class="form-row">
+        <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname"
+                placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Contact Number</label>
+            <input type="tel" id="phone" name="phone"
+                placeholder="09XXXXXXXXX" pattern="09[0-9]{9}"
+                title="Enter an 11-digit Philippine mobile number starting with 09."
+                required>
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+            <label for="service">Dental Service</label>
+            <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="Teeth Cleaning">Teeth Cleaning</option>
+                <option value="Tooth Extraction">Tooth Extraction</option>
+                <option value="Dental Checkup">Dental Checkup</option>
+                <option value="Tooth Filling">Tooth Filling</option>
+                <option value="Braces Consultation">Braces Consultation</option>
+                <option value="Teeth Whitening">Teeth Whitening</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label for="dentist">Preferred Dentist</label>
+            <select id="dentist" name="dentist" required>
+                <option value="">Choose a dentist</option>
+                <option value="Dr. Tess Esperanza">Dr. Tess Esperanza</option>
+                <option value="Dr. Norma Penalosa">Dr. Norma Penalosa</option>
+                <option value="First Available Dentist">First Available Dentist</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="date">Appointment Date</label>
+            <input type="date" id="date" name="date" required>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Preferred Appointment Time</label>
+
+        <div class="time-options">
+            <label class="time-option">
+                <input type="radio" name="time" value="9:00 AM" required>
+                9:00 AM
+            </label>
+
+            <label class="time-option">
+                <input type="radio" name="time" value="10:00 AM">
+                10:00 AM
+            </label>
+
+            <label class="time-option">
+                <input type="radio" name="time" value="1:00 PM">
+                1:00 PM
+            </label>
+
+            <label class="time-option">
+                <input type="radio" name="time" value="2:00 PM">
+                2:00 PM
+            </label>
+
+            <label class="time-option">
+                <input type="radio" name="time" value="3:00 PM">
+                3:00 PM
+            </label>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="message">Additional Message (Optional)</label>
+        <textarea id="message" name="message"
+            placeholder="Tell us if you have any concerns..."
+            rows="4"></textarea>
+    </div>
+
+    <button type="submit" class="submit-button">
+        Reserve My Appointment
+    </button>
+
+</form>
+
+<!-- Feedback and Confirmation -->
+<div id="feedback" aria-live="polite"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 DEVÉ Dental Clinic. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
